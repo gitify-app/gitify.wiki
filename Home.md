@@ -4,3 +4,4 @@
  - [ ] Run the build script `npm run build`
  - [ ] Logout & Login
  - [ ] Check if *open at startup* works
+ - [ ] Update `package.json` version & `auto_update.json` url (Auto Update)
