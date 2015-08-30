@@ -5,3 +5,4 @@
  - [ ] Logout & Login
  - [ ] Check if *open at startup* works
  - [ ] Update `package.json` version & `auto_update.json` url (Auto Update)
+ - [ ] Check App Icon & Notifications Icon after `codesign`
