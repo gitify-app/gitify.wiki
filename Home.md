@@ -1,9 +1,12 @@
 ### Before Release
 
  - [ ] Check if the client secret key is in place (`src/js/components/login.js`)
+ - [ ] **Before Build**: Update version in `package.json` and `auto_update.json`
  - [ ] Run the build script `npm run build`
+
+### To Test Once Release is Built
+
  - [ ] Logout & Login
  - [ ] Check if *open at startup* works
- - [ ] Update `package.json` version & `auto_update.json` url (Auto Update)
  - [ ] Check version number in settings(in-app)
  - [ ] Check App Icon & Notifications Icon after `codesign`
