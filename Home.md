@@ -1,3 +1,11 @@
+### Plans & Ideas
+
+- [ ] Support GitHub Enterprise
+- [ ] Cross-Platform Support (Windows & Linux)
+- [ ] New Logo & Theme
+- [ ] Use redux instead of reflux
+- [ ] Mark all notifications as read
+
 ### Before Release
 
  - [ ] Check if the client secret key is in place (`src/js/components/login.js`)
