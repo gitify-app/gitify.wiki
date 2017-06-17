@@ -1,10 +1,11 @@
 ### Plans & Ideas
 
-- [ ] Support GitHub Enterprise
 - [ ] Cross-Platform Support (Windows & Linux)
-- [ ] New Logo & Theme
-- [ ] Use redux instead of reflux
 - [ ] Mark all notifications as read
+- [x] Support GitHub Enterprise
+- [x] New Logo & Theme
+- [x] Use redux instead of reflux
+
 
 ### Before Release
 
